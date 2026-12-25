@@ -477,3 +477,5 @@ charitable, educational, public research, public safety, health and government
 organizations. **Commercial use is not permitted** without a separate license
 from the author. Earlier releases were published under Apache-2.0 and remain
 available under those terms.
+
+[See how vegg works, step by step](https://ghoshsrinjoy.github.io/projects/vegg/). More of my work: [projects](https://ghoshsrinjoy.github.io/projects/) and [machine learning playgrounds](https://ghoshsrinjoy.github.io/spaces/) that run in your browser.
