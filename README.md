@@ -91,6 +91,18 @@ Other problems it handles for you:
 
 ## Install
 
+> [!NOTE]
+> vegg isn't on PyPI or crates.io yet, and there are no downloads so far. Until the
+> first release, `pip install vegg` and `cargo install vegg` don't work. Install it
+> from this repository instead, either as a program or for Python:
+>
+> ```bash
+> git clone https://github.com/GhoshSrinjoy/vegg.git
+> cd vegg
+> cargo install --path native/cli --locked   # the program: fast engine, needs Rust 1.88 or newer
+> pip install ".[arrow]"                     # for Python: needs no Rust, but lacks the fast engine
+> ```
+
 ```bash
 pip install vegg              # the package, with the native engine where a wheel has it
 pip install "vegg[arrow]"     # adds pyarrow: ORC, Excel, JSON arrays, in-memory tables
